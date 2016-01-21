@@ -1,0 +1,1 @@
+LINTools is written fully in Python and can therefore rely on several already published and trusted libraries. 
