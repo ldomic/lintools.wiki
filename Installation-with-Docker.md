@@ -5,8 +5,11 @@ LINTools script requires quite a few dependencies and installing them all can ta
 2 Once you have tested that your Docker installation is functional, you can build a container. For that you will need that Dockerfile we mentioned previously! A Dockerfile is essentially a text file containing instructions for installation, so you can obtain the Dockerfile in two ways:
 * cloning the lintools repository
 * copying the text from Dockerfile on GitHub
-`cd mydockerbuild
-touch Dockerfile
-open -e Dockerfile`
+
+    `cd mydockerbuild
+    touch Dockerfile
+    open -e Dockerfile`
 The building happens in the directory where the Dockerfile is saved. With the docker-machine running:
-`docker build -t lintools .`
+
+
+    `docker build -t lintools .`
