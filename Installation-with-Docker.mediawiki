@@ -30,7 +30,7 @@ I would also suggest adding an alias for lintools in the .bashrc file of the vir
   > nano .bashrc
 
 Add this line:
-  alias lintools = "python /my_software2/lintools/lintools/lintools.py"
+  alias lintools="python /my_software2/lintools/lintools/lintools.py"
 save the file and move back to /data
 
   > cd /data
