@@ -29,7 +29,7 @@ The trickiest one to install is rdkit. Generally, the best way to install it, is
 === LINTools from source ===
 
 If you like more control over what you are building, you can build it from the source.
-
+    cd /home/my_software/   #go to a directory where you want to install lintools
     git clone https://github.com/ldomic/lintools.git
     cd lintools
     python setup.py build
@@ -43,7 +43,11 @@ If you log out of this terminal session, next time you want to use lintools, you
 
     source activate my-rdkit-env
 
+It can also be very useful to add a similar line to your .bashrc file
 
+   alias lintools = "python /home/my_software/lintools/lintools/lintools.py"
+
+This will allow to call lintools easily from anywhere in your filesystem.
 
 
 
