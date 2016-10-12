@@ -1,5 +1,5 @@
 If you want to have a look at a single topology file - a docked pose or a frame from simulation - it is easily done with LINTools. 
-Since LINTools uses MDAnalysis to support importing of files, any filetype [ https://pythonhosted.org/MDAnalysis/documentation_pages/coordinates/init.html#id1 supported by MDAnalysis] can be imported by LINTools as well. In these examples, a [http://www.rcsb.org/pdb/explore.do?structureId=4XP1 PDB] file is used. 
+Since LINTools uses MDAnalysis to support importing of files, any filetype [supported by MDAnalysis] (https://pythonhosted.org/MDAnalysis/documentation_pages/coordinates/init.html#id1) can be imported by LINTools as well. In these examples, a [PDB] (http://www.rcsb.org/pdb/explore.do?structureId=4XP1)  file is used. 
 
 The simplest case requires just the topology file, MOL2 file of the ligand and an output filename
 
@@ -27,3 +27,4 @@ In this case 4 (LDP) was selected. Once that is done, the next option is present
 
 After entering 1, LINTools will start working on your picture by detecting hydrogen bonds and deciding where to put residues that are close by. Once everything is plotted and an image is assembled, you will be notified. (It should only take a couple of seconds though, so no coffee time). Of course, you can try the other options as well.
 
+![](https://github.com/ldomic/lintools/blob/master/lintools/images/ldp_amino.png)
