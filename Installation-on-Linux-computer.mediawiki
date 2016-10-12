@@ -4,7 +4,7 @@ This page should help with installation of LINTools and all its dependencies on 
 
 Conda is a cross-platform package manager that can easily install various open-source packages. The quickest way to obtain conda is through installation of miniconda - this will contain just conda, its dependencies and Python.
 
-It can be downloaded from [http://conda.pydata.org/miniconda.html here]. Once that is done:
+It can be downloaded from [http://conda.pydata.org/miniconda.html here]. Make sure you go for the Python v2.7. Once that is done:
 
     bash Miniconda2-latest-Linux-x86_64.sh
 
@@ -36,6 +36,7 @@ If you like more control over what you are building, you can build it from the s
     python setup.py install
 
 After these steps, you can check whether everything has ran smoothly by importing lintools in python.
+If you have both Python 3.* and 2.* it can be use
 
     >  import lintools
 
@@ -47,8 +48,11 @@ It can also be very useful to add a similar line to your .bashrc file
 
    alias lintools = "python /home/my_software/lintools/lintools/lintools.py"
 
-This will allow to call lintools easily from anywhere in your filesystem.
+If you have both Python 3.* and 2.* it can be useful to add this line instead, specifying the Python version.
 
+   alias lintools="python2.7 /home/my_software/lintools/lintools/lintools.py"
+
+This will allow to call lintools easily from anywhere in your filesystem.
 
 
 
