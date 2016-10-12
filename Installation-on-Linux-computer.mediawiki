@@ -46,7 +46,7 @@ If you log out of this terminal session, next time you want to use lintools, you
 
 It can also be very useful to add a similar line to your .bashrc file
 
-   alias lintools = "python /home/my_software/lintools/lintools/lintools.py"
+   alias lintools="python /home/my_software/lintools/lintools/lintools.py"
 
 If you have both Python 3.* and 2.* it can be useful to add this line instead, specifying the Python version.
 
