@@ -37,4 +37,4 @@ If for some reason you do not want to analyse hydrogen bonds (or it is known tha
 
 ## Additional options
 
-New options will be added with time and the developers would welcome suggestions for new features and feasibility. These can be submitted to the issues.
+New options will be added with time and the developers would welcome suggestions for new features and feasibility. These can be submitted to the [issues](https://github.com/ldomic/lintools/issues).
