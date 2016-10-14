@@ -34,9 +34,8 @@ This makes sure that the MOL2 file corresponds precisely to the ligand selection
 
 This error message comes with suggestions for action - read the full error message and act accordingly. 
 
-It can occur for one of 2 reasons - the ligand is either not in the binding site or spends little time there. In this case, having a look at the trajectory (or topology) is recommended to decide on further course of action - if the ligand escapes as soon as the simulation starts, there is no point in re-analysing it, however, if is stays and then leaves or moves, re-analysis can be very useful - either by reducing the analysis cutoff (default at 0.3) or splitting the simulation either manually or using options available in LINTools. 
+It can occur for one of 2 reasons - the ligand is either not in the binding site or spends little time there. In this case, having a look at the trajectory (or topology) is recommended to decide on further course of action - if the ligand escapes as soon as the simulation starts, there is no point in re-analysing it, however, if is stays and then leaves or moves, re-analysis can be very useful - either by reducing the [analysis cutoff] (https://github.com/ldomic/lintools/wiki/Description-of-available-options) (default at 0.3) or splitting the simulation either manually or using options available in LINTools. 
 
 ## Errors with SVG file or other errors that do not look like part of LINTools:
 
 These are most likely bugs and the developers would like to encourage you to submit an issue report.
-
