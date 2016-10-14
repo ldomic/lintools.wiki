@@ -38,4 +38,4 @@ It can occur for one of 2 reasons - the ligand is either not in the binding site
 
 ## Errors with SVG file or other errors that do not look like part of LINTools:
 
-These are most likely bugs and the developers would like to encourage you to submit an issue report.
+These are most likely bugs and the developers would like to encourage you to submit an [issue report](https://github.com/ldomic/lintools/issues).
