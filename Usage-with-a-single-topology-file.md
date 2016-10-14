@@ -25,6 +25,6 @@ In this case 4 (LDP) was selected. Once that is done, the next option is present
     3  :  clock
     Choose diagram type: 
 
-After entering 1, LINTools will start working on your picture by detecting hydrogen bonds and deciding where to put residues that are close by. Once everything is plotted and an image is assembled, you will be notified. (It should only take a couple of seconds though, so no coffee time). Of course, you can try the other options as well.
+After entering 1, LINTools will start working on your picture by detecting hydrogen bonds and deciding where to put residues that are close by. Once everything is plotted and an image is assembled, you will be notified. (It should only take a couple of seconds though, so no coffee time). Of course, you can try the [other options](https://github.com/ldomic/lintools/wiki/Description-of-available-options) as well.
 
 ![](https://github.com/ldomic/lintools/blob/master/lintools/images/ldp_amino.png)
