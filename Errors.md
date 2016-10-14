@@ -3,7 +3,7 @@
 
 Possible causes and solutions: 
 
-Either the format of the file is wrong or there are errors in file itself. Check the guide on how to make MOL2 files for your ligand. 
+Either the format of the file is wrong or there are errors in file itself. Check the [guide on how to make MOL2 files](https://github.com/ldomic/lintools/wiki/Guide-on-making-MOL2-files-of-ligands) for your ligand. 
 Additionally, it is possible that RDKit does not recognise the atom types in your MOL2 file - this is very likely if you have prepared your MOL2 file through antechamber.
 
 Example MOL2 file that gives an error:
