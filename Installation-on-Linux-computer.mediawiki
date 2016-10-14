@@ -36,7 +36,7 @@ If you like more control over what you are building, you can build it from the s
     python setup.py install
 
 After these steps, you can check whether everything has ran smoothly by importing lintools in python.
-If you have both Python 3.* and 2.* it can be use
+
 
     >  import lintools
 
