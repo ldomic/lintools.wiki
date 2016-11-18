@@ -29,7 +29,7 @@ The trickiest one to install is rdkit. Generally, the best way to install it, is
     #For Mac (OSX)
     conda install -c omnia openbabel=2015.09 
     #For Linux
-    TBA
+    sudo apt-get install openbabel
 
 
 === LINTools from source ===
@@ -59,5 +59,4 @@ If you have both Python 3.* and 2.* it can be useful to add this line instead, s
    alias lintools="python2.7 /home/my_software/lintools/lintools/lintools.py"
 
 This will allow to call lintools easily from anywhere in your filesystem.
-
 
