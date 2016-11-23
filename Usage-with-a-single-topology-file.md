@@ -1,11 +1,11 @@
 If you want to have a look at a single topology file - a docked pose or a frame from simulation - it is easily done with LINTools. 
 Since LINTools uses MDAnalysis to support importing of files, any filetype [supported by MDAnalysis] (https://pythonhosted.org/MDAnalysis/documentation_pages/coordinates/init.html#id1) can be imported by LINTools as well. In these examples, a [PDB] (http://www.rcsb.org/pdb/explore.do?structureId=4XP1)  file is used. 
 
-The simplest case requires just the topology file, MOL2 file of the ligand and an output filename
+The simplest case requires just the topology file and an output filename
 
-    lintools -t 4XP1.pdb -mol2 lig.mol2 -o my_ligand_pic
+    lintools -t 4XP1.pdb  -o my_ligand_pic
 
-This input will provide you with a selection of ligands that can be analysed; make sure you choose the same ligand molecule that you have provided a MOL2 file for - otherwise the program will exit with an error:
+This input will provide you with a selection of ligands that can be analysed:
 
     # Nr  # Name   # Resnumber  # Chain ID
     0 MAL 704 A
