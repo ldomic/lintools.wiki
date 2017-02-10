@@ -20,7 +20,8 @@ LINTools depends on several other libraries to create the data. All of these can
 
 The trickiest one to install is rdkit. Generally, the best way to install it, is to install it in its own conda environment.
 
-    conda create -c https://conda.anaconda.org/rdkit -n my-rdkit-env rdkit
+    conda create -c https://conda.anaconda.org/rdkit -n my-rdkit-env rdkit=2016.03.4
+
     conda install -y -n my-rdkit-env matplotlib geos shapely scipy numpy pip nose
     source activate my-rdkit-env
     pip install MDAnalysis
