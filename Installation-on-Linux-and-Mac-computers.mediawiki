@@ -24,7 +24,7 @@ The trickiest one to install is rdkit. Generally, the best way to install it, is
 
     conda install -y -n my-rdkit-env matplotlib geos shapely scipy numpy pip nose
     source activate my-rdkit-env
-    pip install MDAnalysis
+    pip install MDAnalysis mdtraj
 
 
     #For Mac (OSX)
@@ -60,4 +60,3 @@ If you have both Python 3.* and 2.* it can be useful to add this line instead, s
    alias lintools="python2.7 /home/my_software/lintools/lintools/lintools.py"
 
 This will allow to call lintools easily from anywhere in your filesystem.
-
