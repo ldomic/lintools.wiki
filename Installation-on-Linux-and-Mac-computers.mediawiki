@@ -22,7 +22,7 @@ The trickiest one to install is rdkit. Generally, the best way to install it, is
 
     conda create -c https://conda.anaconda.org/rdkit -n my-rdkit-env rdkit=2016.03.4
 
-    conda install -y -n my-rdkit-env matplotlib geos shapely scipy numpy pip nose python git
+    conda install -y -n my-rdkit-env matplotlib geos shapely scipy numpy pip nose cython git
     source activate my-rdkit-env
     pip install MDAnalysis mdtraj
 
