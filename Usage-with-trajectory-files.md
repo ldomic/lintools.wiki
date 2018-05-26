@@ -6,8 +6,8 @@ The usage with trajectory file or files is very similar to the usage with a [sin
     lintools -t topology_file -x traj_file  -o my_output
 
 
-It is possible to submit and analyse multiple trajectories, provided they all fit with the topology file. 
+It is possible to submit and analyse multiple trajectories, provided they are all compatible with the same topology file. 
 
     lintools -t topology_file -x traj_file1 traj_file2 traj_file3  -o my_output
 
-At the moment there is no limit on how many trajectory files can be submitted for analysis. Once the script is loaded you will be asked to choose ligand and diagram type. Detailed description of this process is described [here](https://github.com/ldomic/lintools/wiki/Usage-with-a-single-topology-file).
+At the moment there is no limit on how many trajectory files can be submitted for analysis. Once the script is loaded you will be asked to choose the ligand and diagram type. A detailed description of this process can be found [here](https://github.com/ldomic/lintools/wiki/Usage-with-a-single-topology-file).
